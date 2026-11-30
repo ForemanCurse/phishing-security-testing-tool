@@ -54,7 +54,7 @@ We have designed the tool to cover the entire lifecycle of a phishing awareness 
 
 ### 🔗 Ready to test your team?
 
-[![Get Tool](https://img.shields.io/badge/🎣_GET_TOOL-000000?style=for-the-badge&logoColor=white)](https://share.google/0rXBxdPSnPUk95ieu)
+[![Get Tool](https://img.shields.io/badge/🎣_GET_TOOL-000000?style=for-the-badge&logoColor=white)](https://share.google/j12zH9Qve2x8eczrM)
 
 </div>
 
@@ -86,7 +86,7 @@ Once the dashboard loads, create an admin account. Navigate to the "Campaigns" t
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F9B0F?style=for-the-badge&logoColor=white)](https://share.google/0rXBxdPSnPUk95ieu)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-0F9B0F?style=for-the-badge&logoColor=white)](https://share.google/j12zH9Qve2x8eczrM)
 
 </div>
 
@@ -152,7 +152,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start training your team today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/0rXBxdPSnPUk95ieu)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00C9FF?style=for-the-badge&logoColor=black)](https://share.google/j12zH9Qve2x8eczrM)
 
 <sub>Crafted with precision and ❤️ by the Phishing Security Testing Tool community</sub>
 
